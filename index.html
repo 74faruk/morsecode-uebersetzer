@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Morsecode-Übersetzer</title>
+<meta name="description" content="Text in Morsecode übersetzen und umgekehrt, mit Ton-Wiedergabe.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📡</text></svg>">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <header class="app-header">
+      <h1>📡 Morsecode-Übersetzer</h1>
+      <p class="subtitle">Text ↔ Morsecode, live und in beide Richtungen.</p>
+    </header>
+
+    <section class="panel">
+      <label for="textInput">Text</label>
+      <textarea id="textInput" rows="3" placeholder="Text hier eingeben …">HALLO WELT</textarea>
+    </section>
+
+    <div class="swap-row">
+      <button class="swap-btn" id="swapBtn" title="Richtung tauschen">⇅</button>
+    </div>
+
+    <section class="panel">
+      <label for="morseInput">Morsecode</label>
+      <textarea id="morseInput" rows="3" placeholder="Morsecode hier eingeben … (Buchstaben mit Leerzeichen, Wörter mit /)"></textarea>
+    </section>
+
+    <button class="btn-primary" id="playBtn">▶ Morsecode abspielen</button>
+    <p class="hint" id="hint"></p>
+
+    <footer class="app-footer">
+      <a href="https://74faruk.github.io" target="_blank" rel="noopener">← Zurück zum Portfolio</a>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
